@@ -11,6 +11,9 @@ This document is all you need to know about what's required in your repo.json fi
 A lot of the behavior described in this document is affected by the config settings described in config.
 
 
+> [!TIP]
+> Non-array- and non-objects can also placed inside the `module.prop` file!
+
 ### support
 
 The URL to your project's support page, forum, or issue tracker where users can get help or report problems.
@@ -54,6 +57,8 @@ Example:
 ### license
 
 An SPDX identifier specifying the license for the project.
+
+<sub>_For SPDX identifiers, see the [SPDX license list](https://spdx.org/licenses/)._</sub>
 
 Example:
 
@@ -106,6 +111,9 @@ Example:
 
 ### categories
 
+> [!IMPORTANT]
+> Repository owners can set a whitelist to prevent spam and abuse
+
 An array of categories the module belongs to.
 
 Example:
@@ -142,6 +150,9 @@ Example:
 ```
 
 ### root
+
+> [!NOTE]
+> If you want to implant this into your app, you should follow the [semver](https://www.npmjs.com/package/semver) syntax
 
 Defines the minimum version requirements for root solutions such as Magisk, KernelSU, or APatch.
 
