@@ -5,12 +5,6 @@ The core of detailing to modules in [Googlers-Repo/magisk-modules-repo-util](htt
 - [Googlers Magisk Repo](https://gr.dergoogler.com/gmr)
 - [Magisk Modules Alt Repo](https://magisk-modules-alt-repo.github.io/json-v2/)
 
-## Description
-This document is all you need to know about what's required in your repo.json file. It must be actual JSON, not just a JavaScript object literal.
-
-A lot of the behavior described in this document is affected by the config settings described in config.
-
-
 > [!TIP]
 > Non-array- and non-objects can also placed inside the `module.prop` file!
 
