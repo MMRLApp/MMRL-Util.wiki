@@ -1,0 +1,155 @@
+----
+
+The core of detailing to modules [magisk-modules-repo-util](https://github.com/Googlers-Repo/magisk-modules-repo-util)
+
+> Remember to use [Googlers-Repo/magisk-modules-repo-util](https://github.com/Googlers-Repo/magisk-modules-repo-util) to use this feature
+
+
+## Description
+This document is all you need to know about what's required in your repo.json file. It must be actual JSON, not just a JavaScript object literal.
+
+A lot of the behavior described in this document is affected by the config settings described in config.
+
+
+### support
+
+The URL to your project's support page, forum, or issue tracker where users can get help or report problems.
+
+Example:
+
+```json
+"support": "https://github.com/owner/project/issues"
+```
+
+### donate
+
+The URL to the donation page for your project, where users can financially support its development.
+
+Example:
+
+```json
+"donate": "https://example.com/donate"
+```
+
+### cover
+
+The URL to a cover image representing the project. This should typically be a featured graphic for the project.
+
+Example:
+
+```json
+"cover": "https://example.com/cover.png"
+```
+
+### icon
+
+The URL to the icon image of the project, which should be squared and no larger than 512x512 pixels.
+
+Example:
+
+```json
+"icon": "https://example.com/icon.png"
+```
+
+### license
+
+An SPDX identifier specifying the license for the project.
+
+Example:
+
+```json
+"license": "MIT"
+```
+
+### readme
+
+The URL to the project's README file, which typically contains information like a project description and setup instructions.
+
+Example:
+
+```json
+"readme": "https://github.com/owner/project#readme"
+```
+
+### homepage
+
+The URL to the homepage of the project.
+
+Example:
+
+```json
+"homepage": "https://example.com"
+```
+
+### screenshots
+
+An array of URLs to screenshots of the module.
+
+Example:
+
+```json
+"screenshots": [
+  "https://example.com/screenshot1.png",
+  "https://example.com/screenshot2.png"
+]
+```
+
+### category
+
+The category the module belongs to. This field is deprecated.
+
+Example:
+
+```json
+"category": "Utility"
+```
+
+### categories
+
+An array of categories the module belongs to.
+
+Example:
+
+```json
+"categories": ["Utility", "Tools"]
+```
+
+### require
+
+An array of `module_id`s this module depends on.
+
+Example:
+
+```json
+"require": [
+  "com.example.module1",
+  "com.example.module2"
+]
+```
+
+### note
+
+An additional note for the module. This is an optional field, but if it's defined, the message field is required.
+
+Example:
+
+```json
+"note": {
+  "title": "Important Update",
+  "color": "red",
+  "message": "This module requires Magisk version 24.0 or higher."
+}
+```
+
+### root
+
+Defines the minimum version requirements for root solutions such as Magisk, KernelSU, or APatch.
+
+Example:
+
+```json
+"root": {
+  "kernelsu": ">= 1.0.0",
+  "magisk": ">= 24.0"
+}
+```
