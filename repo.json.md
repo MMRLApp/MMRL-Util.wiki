@@ -1,9 +1,9 @@
-----
+The core of detailing to modules in [Googlers-Repo/magisk-modules-repo-util](https://github.com/Googlers-Repo/magisk-modules-repo-util)
 
-The core of detailing to modules [magisk-modules-repo-util](https://github.com/Googlers-Repo/magisk-modules-repo-util)
+## Supported Repositories
 
-> Remember to use [Googlers-Repo/magisk-modules-repo-util](https://github.com/Googlers-Repo/magisk-modules-repo-util) to use this feature
-
+- [Googlers Magisk Repo](https://gr.dergoogler.com/gmr)
+- [Magisk Modules Alt Repo](https://magisk-modules-alt-repo.github.io/json-v2/)
 
 ## Description
 This document is all you need to know about what's required in your repo.json file. It must be actual JSON, not just a JavaScript object literal.
